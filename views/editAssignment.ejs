@@ -1,0 +1,45 @@
+<h1 class="h3 mb-3">Edit Assignment</h1>
+
+<% if (error) { %>
+  <div class="alert alert-danger"><%= error %></div>
+<% } %>
+
+<form action="/assignments/edit/<%= assignment._id %>" method="POST" class="form-panel">
+  <div class="mb-3">
+    <label for="title" class="form-label">Assignment Title</label>
+    <input type="text" class="form-control" id="title" name="title" value="<%= assignment.title %>" required>
+  </div>
+  <div class="mb-3">
+    <label for="course" class="form-label">Course</label>
+    <input type="text" class="form-control" id="course" name="course" value="<%= assignment.course %>" required>
+  </div>
+  <div class="mb-3">
+    <label for="description" class="form-label">Description</label>
+    <textarea class="form-control" id="description" name="description" rows="3"><%= assignment.description %></textarea>
+  </div>
+  <div class="mb-3">
+    <label for="dueDate" class="form-label">Due Date</label>
+    <input type="date" class="form-control" id="dueDate" name="dueDate"
+           value="<%= new Date(assignment.dueDate).toISOString().slice(0, 10) %>" required>
+  </div>
+  <div class="row">
+    <div class="col-md-6 mb-3">
+      <label for="priority" class="form-label">Priority</label>
+      <select class="form-select" id="priority" name="priority">
+        <% ['Low', 'Medium', 'High'].forEach((value) => { %>
+          <option value="<%= value %>" <%= assignment.priority === value ? 'selected' : '' %>><%= value %></option>
+        <% }) %>
+      </select>
+    </div>
+    <div class="col-md-6 mb-3">
+      <label for="status" class="form-label">Status</label>
+      <select class="form-select" id="status" name="status">
+        <% ['Pending', 'In Progress', 'Completed'].forEach((value) => { %>
+          <option value="<%= value %>" <%= assignment.status === value ? 'selected' : '' %>><%= value %></option>
+        <% }) %>
+      </select>
+    </div>
+  </div>
+  <button type="submit" class="btn btn-primary">Update Assignment</button>
+  <a href="/assignments" class="btn btn-secondary">Cancel</a>
+</form>

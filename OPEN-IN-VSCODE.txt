@@ -1,0 +1,28 @@
+STUDENT ASSIGNMENT TRACKER - OPENING IN VS CODE
+
+1. Extract this ZIP file.
+2. In VS Code, choose File > Open Folder.
+3. Open the StudentAssignmentTracker folder (the folder containing package.json).
+4. Open Terminal > New Terminal.
+5. Run: npm install
+6. Copy .env.example to a new file named .env.
+7. For a quick local test, keep USE_LOCAL_DATA=true in .env.
+8. Run: npm start
+9. Open http://localhost:3000 in your browser.
+
+The browser-prototype folder contains a separate standalone HTML mock-up.
+It is not the Express/MongoDB assignment application.
+
+BEFORE SUBMISSION:
+- Configure and test MongoDB Atlas/Mongoose.
+- Check every rubric requirement in the assignment PDF.
+- Create the separate project-plan Word document and include a visual.
+- Check .env is ignored by .gitignore. Never commit real credentials.
+- Push the project to a public GitHub repository.
+- Deploy the Express app online and test the public URL.
+- Verify CRUD, delete confirmation, comments, shared header/footer,
+  splash page, and public collection list.
+- Add any required stylesheet attribution to the header and README.
+
+This is starter code, not a guaranteed full-mark or final submission.
+Understand the code and follow your course's academic-integrity rules.
