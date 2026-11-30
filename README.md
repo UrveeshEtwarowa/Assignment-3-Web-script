@@ -28,5 +28,5 @@ The Student Assignment Tracker is a web application designed to help university 
 
 ## References
 
-- OpenAI. "ChatGPT." *ChatGPT*, model GPT-6, OpenAI, 29 Nov. 2026, https://chatgpt.com/. used  to help organize the project code and review its structure.
+- OpenAI. "ChatGPT." *ChatGPT*, model GPT-6, OpenAI, 29 Nov. 2026, https://chatgpt.com/. used  to help organize the project code.
 
